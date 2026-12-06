@@ -1,8 +1,8 @@
 payload:
-# Checksum: MTc5NjQ1MzM4Ngo=
+# Checksum: MTc5NjUzOTAzMQo=
 # Title: Zhijie's GFWList for Clash
-# Version: 1.0.0-20261205-2
-# TimeUpdated: 2026-12-05T06:49:46+00:00
+# Version: 1.0.0-20261206-2
+# TimeUpdated: 2026-12-06T06:37:11+00:00
 # Expires: 3 hours (update frequency)
 # Homepage: https://github.com/hezhijie0327/GFWList2PAC
   - DOMAIN-SUFFIX,000aa.com
@@ -6065,6 +6065,9 @@ payload:
   - DOMAIN-SUFFIX,bybit.biz
   - DOMAIN-SUFFIX,bybit.cloud
   - DOMAIN-SUFFIX,bybit.com
+  - DOMAIN-SUFFIX,bybit.eu
+  - DOMAIN-SUFFIX,bybit.kz
+  - DOMAIN-SUFFIX,bybit.org
   - DOMAIN-SUFFIX,bybitglobal.com
   - DOMAIN-SUFFIX,bycbe.com
   - DOMAIN-SUFFIX,bycsi.com
@@ -12107,8 +12110,10 @@ payload:
   - DOMAIN-SUFFIX,fevernet.com
   - DOMAIN-SUFFIX,ff.im
   - DOMAIN-SUFFIX,ffacebook.com
+  - DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
   - DOMAIN-SUFFIX,ffc.ac.uk
   - DOMAIN-SUFFIX,ffddff.com
+  - DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
   - DOMAIN-SUFFIX,fffdm.com
   - DOMAIN-SUFFIX,fffff.at
   - DOMAIN-SUFFIX,fffucked.com
@@ -35136,6 +35141,7 @@ payload:
   - DOMAIN-SUFFIX,wsjplus.com
   - DOMAIN-SUFFIX,wsjshop.com
   - DOMAIN-SUFFIX,wsjwine.com
+  - DOMAIN-SUFFIX,wsot2022.com
   - DOMAIN-SUFFIX,wspcr.ac.uk
   - DOMAIN-SUFFIX,wtbn.org
   - DOMAIN-SUFFIX,wtc.ac.uk
