@@ -1,8 +1,8 @@
 payload:
-# Checksum: MTc5NjgxMjAxNwo=
+# Checksum: MTc5NjkxMDM1MAo=
 # Title: Zhijie's GFWList for Clash Premium
-# Version: 1.0.0-20261209-3
-# TimeUpdated: 2026-12-09T10:26:57+00:00
+# Version: 1.0.0-20261210-4
+# TimeUpdated: 2026-12-10T13:45:50+00:00
 # Expires: 3 hours (update frequency)
 # Homepage: https://github.com/hezhijie0327/GFWList2PAC
   - '+.000aa.com'
@@ -23527,14 +23527,11 @@ payload:
   - '+.ntl.edu.tw'
   - '+.ntl.fyi'
   - '+.ntnews.com.au'
-  - '+.ntp-b.nist.gov'
   - '+.ntp-c.colorado.edu'
-  - '+.ntp-d.nist.gov'
   - '+.ntp-os01.ocn.ad.jp'
   - '+.ntp-servers.net'
   - '+.ntp-tk01.ocn.ad.jp'
   - '+.ntp-tk02.ocn.ad.jp'
-  - '+.ntp-wwv.nist.gov'
   - '+.ntp.dnsbalance.ring.gr.jp'
   - '+.ntp.fiord.ru'
   - '+.ntp.jst.mfeed.ad.jp'
@@ -30020,6 +30017,7 @@ payload:
   - '+.stdavidscollege.ac.uk'
   - '+.stdavidsdaygroup.ac.uk'
   - '+.stdoms.ac.uk'
+  - '+.stdtime.gov.hk'
   - '+.stealthex.io'
   - '+.steam-api.com'
   - '+.steam-chat.com'
@@ -31579,15 +31577,19 @@ payload:
   - '+.time.apple.com'
   - '+.time.asia.apple.com'
   - '+.time.aws.com'
+  - '+.time.chu.nrc.ca'
   - '+.time.cloudflare.com'
   - '+.time.com'
   - '+.time.euro.apple.com'
   - '+.time.facebook.com'
   - '+.time.google.com'
   - '+.time.gov'
+  - '+.time.hko.hk'
   - '+.time.nist.gov'
   - '+.time.nl'
   - '+.time.nrc.ca'
+  - '+.time.smg.gov.mo'
+  - '+.time.ufe.cz'
   - '+.time.windows.com'
   - '+.time1.facebook.com'
   - '+.time1.google.com'

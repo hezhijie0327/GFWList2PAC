@@ -1,8 +1,8 @@
 payload:
-# Checksum: MTc5NjgxMjAxNwo=
+# Checksum: MTc5NjkxMDM1MAo=
 # Title: Zhijie's GFWList for Clash
-# Version: 1.0.0-20261209-3
-# TimeUpdated: 2026-12-09T10:26:57+00:00
+# Version: 1.0.0-20261210-4
+# TimeUpdated: 2026-12-10T13:45:50+00:00
 # Expires: 3 hours (update frequency)
 # Homepage: https://github.com/hezhijie0327/GFWList2PAC
   - DOMAIN-SUFFIX,000aa.com
@@ -23527,14 +23527,11 @@ payload:
   - DOMAIN-SUFFIX,ntl.edu.tw
   - DOMAIN-SUFFIX,ntl.fyi
   - DOMAIN-SUFFIX,ntnews.com.au
-  - DOMAIN-SUFFIX,ntp-b.nist.gov
   - DOMAIN-SUFFIX,ntp-c.colorado.edu
-  - DOMAIN-SUFFIX,ntp-d.nist.gov
   - DOMAIN-SUFFIX,ntp-os01.ocn.ad.jp
   - DOMAIN-SUFFIX,ntp-servers.net
   - DOMAIN-SUFFIX,ntp-tk01.ocn.ad.jp
   - DOMAIN-SUFFIX,ntp-tk02.ocn.ad.jp
-  - DOMAIN-SUFFIX,ntp-wwv.nist.gov
   - DOMAIN-SUFFIX,ntp.dnsbalance.ring.gr.jp
   - DOMAIN-SUFFIX,ntp.fiord.ru
   - DOMAIN-SUFFIX,ntp.jst.mfeed.ad.jp
@@ -30020,6 +30017,7 @@ payload:
   - DOMAIN-SUFFIX,stdavidscollege.ac.uk
   - DOMAIN-SUFFIX,stdavidsdaygroup.ac.uk
   - DOMAIN-SUFFIX,stdoms.ac.uk
+  - DOMAIN-SUFFIX,stdtime.gov.hk
   - DOMAIN-SUFFIX,stealthex.io
   - DOMAIN-SUFFIX,steam-api.com
   - DOMAIN-SUFFIX,steam-chat.com
@@ -31579,15 +31577,19 @@ payload:
   - DOMAIN-SUFFIX,time.apple.com
   - DOMAIN-SUFFIX,time.asia.apple.com
   - DOMAIN-SUFFIX,time.aws.com
+  - DOMAIN-SUFFIX,time.chu.nrc.ca
   - DOMAIN-SUFFIX,time.cloudflare.com
   - DOMAIN-SUFFIX,time.com
   - DOMAIN-SUFFIX,time.euro.apple.com
   - DOMAIN-SUFFIX,time.facebook.com
   - DOMAIN-SUFFIX,time.google.com
   - DOMAIN-SUFFIX,time.gov
+  - DOMAIN-SUFFIX,time.hko.hk
   - DOMAIN-SUFFIX,time.nist.gov
   - DOMAIN-SUFFIX,time.nl
   - DOMAIN-SUFFIX,time.nrc.ca
+  - DOMAIN-SUFFIX,time.smg.gov.mo
+  - DOMAIN-SUFFIX,time.ufe.cz
   - DOMAIN-SUFFIX,time.windows.com
   - DOMAIN-SUFFIX,time1.facebook.com
   - DOMAIN-SUFFIX,time1.google.com
