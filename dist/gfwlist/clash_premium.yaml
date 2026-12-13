@@ -1,8 +1,8 @@
 payload:
-# Checksum: MTc5NzA4NDU0OAo=
+# Checksum: MTc5NzE2NDkwNQo=
 # Title: Zhijie's GFWList for Clash Premium
-# Version: 1.0.0-20261212-4
-# TimeUpdated: 2026-12-12T14:09:08+00:00
+# Version: 1.0.0-20261213-4
+# TimeUpdated: 2026-12-13T12:28:25+00:00
 # Expires: 3 hours (update frequency)
 # Homepage: https://github.com/hezhijie0327/GFWList2PAC
   - '+.000aa.com'
@@ -1382,6 +1382,8 @@ payload:
   - '+.aiasahi.jp'
   - '+.aib.ac.uk'
   - '+.aibaobei.me'
+  - '+.aicode.clients.google.com'
+  - '+.aicode.clients6.google.com'
   - '+.aicoin.com'
   - '+.aicu.cc'
   - '+.aidc.com.tw'
@@ -1741,7 +1743,9 @@ payload:
   - '+.alivevue.com'
   - '+.aljazeera.com'
   - '+.aljazeera.net'
+  - '+.alkalicore-pa.clients.google.com'
   - '+.alkalicore-pa.clients6.google.com'
+  - '+.alkalimakersuite-pa.clients.google.com'
   - '+.alkalimakersuite-pa.clients6.google.com'
   - '+.alkasir.com'
   - '+.all-sex-links.com'
@@ -2248,6 +2252,7 @@ payload:
   - '+.antigravity-pa.googleapis.com'
   - '+.antigravity.google'
   - '+.antigravity.googleapis.com'
+  - '+.antigravity.static.usercontent.goog'
   - '+.antiphishing.nl'
   - '+.antiphishing.ru'
   - '+.antiquity.ac.uk'
@@ -26560,6 +26565,7 @@ payload:
   - '+.qwant.fr'
   - '+.qwant.it'
   - '+.qwapi.com'
+  - '+.qwen.com'
   - '+.qx.net'
   - '+.qxbbs.org'
   - '+.qycz.org'
@@ -34467,6 +34473,7 @@ payload:
   - '+.webcammedellin.co'
   - '+.webcams.tv'
   - '+.webcamtubexxx.com'
+  - '+.webchannel-alkalimakersuite-pa.clients.google.com'
   - '+.webchannel-alkalimakersuite-pa.clients6.google.com'
   - '+.webcitation.org'
   - '+.webevader.org'

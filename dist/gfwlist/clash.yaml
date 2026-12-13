@@ -1,8 +1,8 @@
 payload:
-# Checksum: MTc5NzA4NDU0OAo=
+# Checksum: MTc5NzE2NDkwNQo=
 # Title: Zhijie's GFWList for Clash
-# Version: 1.0.0-20261212-4
-# TimeUpdated: 2026-12-12T14:09:08+00:00
+# Version: 1.0.0-20261213-4
+# TimeUpdated: 2026-12-13T12:28:25+00:00
 # Expires: 3 hours (update frequency)
 # Homepage: https://github.com/hezhijie0327/GFWList2PAC
   - DOMAIN-SUFFIX,000aa.com
@@ -1382,6 +1382,8 @@ payload:
   - DOMAIN-SUFFIX,aiasahi.jp
   - DOMAIN-SUFFIX,aib.ac.uk
   - DOMAIN-SUFFIX,aibaobei.me
+  - DOMAIN-SUFFIX,aicode.clients.google.com
+  - DOMAIN-SUFFIX,aicode.clients6.google.com
   - DOMAIN-SUFFIX,aicoin.com
   - DOMAIN-SUFFIX,aicu.cc
   - DOMAIN-SUFFIX,aidc.com.tw
@@ -1741,7 +1743,9 @@ payload:
   - DOMAIN-SUFFIX,alivevue.com
   - DOMAIN-SUFFIX,aljazeera.com
   - DOMAIN-SUFFIX,aljazeera.net
+  - DOMAIN-SUFFIX,alkalicore-pa.clients.google.com
   - DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com
+  - DOMAIN-SUFFIX,alkalimakersuite-pa.clients.google.com
   - DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
   - DOMAIN-SUFFIX,alkasir.com
   - DOMAIN-SUFFIX,all-sex-links.com
@@ -2248,6 +2252,7 @@ payload:
   - DOMAIN-SUFFIX,antigravity-pa.googleapis.com
   - DOMAIN-SUFFIX,antigravity.google
   - DOMAIN-SUFFIX,antigravity.googleapis.com
+  - DOMAIN-SUFFIX,antigravity.static.usercontent.goog
   - DOMAIN-SUFFIX,antiphishing.nl
   - DOMAIN-SUFFIX,antiphishing.ru
   - DOMAIN-SUFFIX,antiquity.ac.uk
@@ -26560,6 +26565,7 @@ payload:
   - DOMAIN-SUFFIX,qwant.fr
   - DOMAIN-SUFFIX,qwant.it
   - DOMAIN-SUFFIX,qwapi.com
+  - DOMAIN-SUFFIX,qwen.com
   - DOMAIN-SUFFIX,qx.net
   - DOMAIN-SUFFIX,qxbbs.org
   - DOMAIN-SUFFIX,qycz.org
@@ -34467,6 +34473,7 @@ payload:
   - DOMAIN-SUFFIX,webcammedellin.co
   - DOMAIN-SUFFIX,webcams.tv
   - DOMAIN-SUFFIX,webcamtubexxx.com
+  - DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN-SUFFIX,webcitation.org
   - DOMAIN-SUFFIX,webevader.org
