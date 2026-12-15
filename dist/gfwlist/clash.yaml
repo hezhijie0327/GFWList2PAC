@@ -1,8 +1,8 @@
 payload:
-# Checksum: MTc5NzI1Mzg5NQo=
+# Checksum: MTc5NzM2MTEyMAo=
 # Title: Zhijie's GFWList for Clash
-# Version: 1.0.0-20261214-4
-# TimeUpdated: 2026-12-14T13:11:35+00:00
+# Version: 1.0.0-20261215-6
+# TimeUpdated: 2026-12-15T18:58:40+00:00
 # Expires: 3 hours (update frequency)
 # Homepage: https://github.com/hezhijie0327/GFWList2PAC
   - DOMAIN-SUFFIX,000aa.com
@@ -1667,6 +1667,7 @@ payload:
   - DOMAIN-SUFFIX,alexlur.org
   - DOMAIN-SUFFIX,alfa.me
   - DOMAIN-SUFFIX,alfabank.ru
+  - DOMAIN-SUFFIX,alfabank.sale
   - DOMAIN-SUFFIX,alfabank.st
   - DOMAIN-SUFFIX,alfadirect.ru
   - DOMAIN-SUFFIX,alfera.com.hk
@@ -2840,6 +2841,7 @@ payload:
   - DOMAIN-SUFFIX,argo-bdp.com
   - DOMAIN-SUFFIX,argotunnel.com
   - DOMAIN-SUFFIX,argyllcollege.ac.uk
+  - DOMAIN-SUFFIX,arhivach.ng
   - DOMAIN-SUFFIX,aria.ms
   - DOMAIN-SUFFIX,ariadne.ac.uk
   - DOMAIN-SUFFIX,aricd.ac.uk
@@ -30636,6 +30638,7 @@ payload:
   - DOMAIN-SUFFIX,t-ofp.ru
   - DOMAIN-SUFFIX,t-pulse.ru
   - DOMAIN-SUFFIX,t-splines.com
+  - DOMAIN-SUFFIX,t-static-wv.ru
   - DOMAIN-SUFFIX,t-static.ru
   - DOMAIN-SUFFIX,t-stekovka.ru
   - DOMAIN-SUFFIX,t-tech.dev
@@ -30814,6 +30817,7 @@ payload:
   - DOMAIN-SUFFIX,taylorfrancis.com
   - DOMAIN-SUFFIX,tb-esim.ru
   - DOMAIN-SUFFIX,tb.pro
+  - DOMAIN-SUFFIX,tb.ru
   - DOMAIN-SUFFIX,tbank-online.com
   - DOMAIN-SUFFIX,tbank.ru
   - DOMAIN-SUFFIX,tbcollege.org
@@ -33865,6 +33869,7 @@ payload:
   - DOMAIN-SUFFIX,vnanchoi.ca
   - DOMAIN-SUFFIX,vnet.link
   - DOMAIN-SUFFIX,vnware.net
+  - DOMAIN-SUFFIX,vo.live
   - DOMAIN-SUFFIX,voa-11.akacast.akamaistream.net
   - DOMAIN-SUFFIX,voa.gov
   - DOMAIN-SUFFIX,voa.mobi
@@ -35525,7 +35530,6 @@ payload:
   - DOMAIN-SUFFIX,xiaoou.io
   - DOMAIN-SUFFIX,xiaoou.tv
   - DOMAIN-SUFFIX,xiaoshuobb.life
-  - DOMAIN-SUFFIX,xiaoxue.iis.sinica.edu.tw
   - DOMAIN-SUFFIX,xiaoyaoge.xyz
   - DOMAIN-SUFFIX,xiaxiaoqiang.net
   - DOMAIN-SUFFIX,xicons.org
