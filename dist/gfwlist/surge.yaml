@@ -1,7 +1,7 @@
-# Checksum: MTc5ODUyNTc3NQo=
+# Checksum: MTc5ODYwODk3Mgo=
 # Title: Zhijie's GFWList for Surge
-# Version: 1.0.0-20261229-2
-# TimeUpdated: 2026-12-29T06:29:35+00:00
+# Version: 1.0.0-20261230-1
+# TimeUpdated: 2026-12-30T05:36:12+00:00
 # Expires: 3 hours (update frequency)
 # Homepage: https://github.com/hezhijie0327/GFWList2PAC
 DOMAIN-SUFFIX,000aa.com,PROXY
@@ -1154,10 +1154,13 @@ DOMAIN-SUFFIX,adpornu.xyz,PROXY
 DOMAIN-SUFFIX,adrc-e.ac.uk,PROXY
 DOMAIN-SUFFIX,adrn.ac.uk,PROXY
 DOMAIN-SUFFIX,ads-api.duolingo.com,PROXY
+DOMAIN-SUFFIX,ads-api.tiktok.com,PROXY
 DOMAIN-SUFFIX,ads-pixiv.net,PROXY
+DOMAIN-SUFFIX,ads-sg.tiktok.com,PROXY
 DOMAIN-SUFFIX,ads-twitter.com,PROXY
 DOMAIN-SUFFIX,ads.ac.uk,PROXY
 DOMAIN-SUFFIX,ads.sber.ru,PROXY
+DOMAIN-SUFFIX,ads.tiktok.com,PROXY
 DOMAIN-SUFFIX,ads.viqeo.tv,PROXY
 DOMAIN-SUFFIX,ads.yahoo.com,PROXY
 DOMAIN-SUFFIX,ads.yandex,PROXY
@@ -2108,6 +2111,7 @@ DOMAIN-SUFFIX,analscreen.com,PROXY
 DOMAIN-SUFFIX,analtime.org,PROXY
 DOMAIN-SUFFIX,analvids.com,PROXY
 DOMAIN-SUFFIX,analytics-alv.google.com,PROXY
+DOMAIN-SUFFIX,analytics-sg.tiktok.com,PROXY
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com,PROXY
 DOMAIN-SUFFIX,analytics.facebook.com,PROXY
 DOMAIN-SUFFIX,analytics.tiktok.com,PROXY
@@ -2715,6 +2719,7 @@ DOMAIN-SUFFIX,applexpo.net,PROXY
 DOMAIN-SUFFIX,applezh.com,PROXY
 DOMAIN-SUFFIX,applf.com,PROXY
 DOMAIN-SUFFIX,applfe.com,PROXY
+DOMAIN-SUFFIX,applicationinsights.azure.com,PROXY
 DOMAIN-SUFFIX,applicationinsights.io,PROXY
 DOMAIN-SUFFIX,applicationinsights.net,PROXY
 DOMAIN-SUFFIX,applle.com,PROXY
@@ -16702,7 +16707,6 @@ DOMAIN-SUFFIX,imtoken.fans,PROXY
 DOMAIN-SUFFIX,imzog.com,PROXY
 DOMAIN-SUFFIX,in-bank.ru,PROXY
 DOMAIN-SUFFIX,in-disguise.com,PROXY
-DOMAIN-SUFFIX,in.applicationinsights.azure.com,PROXY
 DOMAIN-SUFFIX,in.com,PROXY
 DOMAIN-SUFFIX,in99.org,PROXY
 DOMAIN-SUFFIX,inaporn.com,PROXY
@@ -16906,6 +16910,7 @@ DOMAIN-SUFFIX,instituteofwar.org,PROXY
 DOMAIN-SUFFIX,institutionofelectronics.ac.uk,PROXY
 DOMAIN-SUFFIX,instructables.com,PROXY
 DOMAIN-SUFFIX,insuyo.xyz,PROXY
+DOMAIN-SUFFIX,int-azure-api.net,PROXY
 DOMAIN-SUFFIX,intagram.com,PROXY
 DOMAIN-SUFFIX,intagrm.com,PROXY
 DOMAIN-SUFFIX,intarch.ac.uk,PROXY
@@ -22174,6 +22179,7 @@ DOMAIN-SUFFIX,namu.wiki,PROXY
 DOMAIN-SUFFIX,nan-net.com,PROXY
 DOMAIN-SUFFIX,nandazhan.com,PROXY
 DOMAIN-SUFFIX,nanhuyt.com,PROXY
+DOMAIN-SUFFIX,nano.org,PROXY
 DOMAIN-SUFFIX,nanocmos.ac.uk,PROXY
 DOMAIN-SUFFIX,nanonamad.com,PROXY
 DOMAIN-SUFFIX,nanopool.org,PROXY
@@ -26834,6 +26840,7 @@ DOMAIN-SUFFIX,regiongold.com,PROXY
 DOMAIN-SUFFIX,registerhulu.com,PROXY
 DOMAIN-SUFFIX,registeridm.com,PROXY
 DOMAIN-SUFFIX,registry.google,PROXY
+DOMAIN-SUFFIX,regprivate.ru,PROXY
 DOMAIN-SUFFIX,reid-kerr.ac.uk,PROXY
 DOMAIN-SUFFIX,reidkerr.ac.uk,PROXY
 DOMAIN-SUFFIX,reigate.ac.uk,PROXY
@@ -32736,6 +32743,7 @@ DOMAIN-SUFFIX,utcnist2.colorado.edu,PROXY
 DOMAIN-SUFFIX,utcnist3.colorado.edu,PROXY
 DOMAIN-SUFFIX,utcreading.ac.uk,PROXY
 DOMAIN-SUFFIX,utdstc.com,PROXY
+DOMAIN-SUFFIX,utopia.cool,PROXY
 DOMAIN-SUFFIX,utopianpal.com,PROXY
 DOMAIN-SUFFIX,uu-gg.com,PROXY
 DOMAIN-SUFFIX,uug22.com,PROXY
@@ -33559,6 +33567,7 @@ DOMAIN-SUFFIX,vmwservices.com,PROXY
 DOMAIN-SUFFIX,vmwxw.com,PROXY
 DOMAIN-SUFFIX,vn.hao123.com,PROXY
 DOMAIN-SUFFIX,vnanchoi.ca,PROXY
+DOMAIN-SUFFIX,vneshtbank.ru,PROXY
 DOMAIN-SUFFIX,vnet.link,PROXY
 DOMAIN-SUFFIX,vnware.net,PROXY
 DOMAIN-SUFFIX,vo.live,PROXY
@@ -34563,6 +34572,7 @@ DOMAIN-SUFFIX,wimpmusic.com,PROXY
 DOMAIN-SUFFIX,winchester.ac.uk,PROXY
 DOMAIN-SUFFIX,wincoll.ac.uk,PROXY
 DOMAIN-SUFFIX,windows-int.net,PROXY
+DOMAIN-SUFFIX,windows-ppe.net,PROXY
 DOMAIN-SUFFIX,windows.nl,PROXY
 DOMAIN-SUFFIX,windows8.hk,PROXY
 DOMAIN-SUFFIX,windowsazure.com,PROXY

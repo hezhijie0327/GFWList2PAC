@@ -1,8 +1,8 @@
 payload:
-# Checksum: MTc5ODUyNTc3NQo=
+# Checksum: MTc5ODYwODk3Mgo=
 # Title: Zhijie's GFWList for Clash Premium
-# Version: 1.0.0-20261229-2
-# TimeUpdated: 2026-12-29T06:29:35+00:00
+# Version: 1.0.0-20261230-1
+# TimeUpdated: 2026-12-30T05:36:12+00:00
 # Expires: 3 hours (update frequency)
 # Homepage: https://github.com/hezhijie0327/GFWList2PAC
   - '+.000aa.com'
@@ -1155,10 +1155,13 @@ payload:
   - '+.adrc-e.ac.uk'
   - '+.adrn.ac.uk'
   - '+.ads-api.duolingo.com'
+  - '+.ads-api.tiktok.com'
   - '+.ads-pixiv.net'
+  - '+.ads-sg.tiktok.com'
   - '+.ads-twitter.com'
   - '+.ads.ac.uk'
   - '+.ads.sber.ru'
+  - '+.ads.tiktok.com'
   - '+.ads.viqeo.tv'
   - '+.ads.yahoo.com'
   - '+.ads.yandex'
@@ -2109,6 +2112,7 @@ payload:
   - '+.analtime.org'
   - '+.analvids.com'
   - '+.analytics-alv.google.com'
+  - '+.analytics-sg.tiktok.com'
   - '+.analytics.cloud.unity3d.com'
   - '+.analytics.facebook.com'
   - '+.analytics.tiktok.com'
@@ -2716,6 +2720,7 @@ payload:
   - '+.applezh.com'
   - '+.applf.com'
   - '+.applfe.com'
+  - '+.applicationinsights.azure.com'
   - '+.applicationinsights.io'
   - '+.applicationinsights.net'
   - '+.applle.com'
@@ -16703,7 +16708,6 @@ payload:
   - '+.imzog.com'
   - '+.in-bank.ru'
   - '+.in-disguise.com'
-  - '+.in.applicationinsights.azure.com'
   - '+.in.com'
   - '+.in99.org'
   - '+.inaporn.com'
@@ -16907,6 +16911,7 @@ payload:
   - '+.institutionofelectronics.ac.uk'
   - '+.instructables.com'
   - '+.insuyo.xyz'
+  - '+.int-azure-api.net'
   - '+.intagram.com'
   - '+.intagrm.com'
   - '+.intarch.ac.uk'
@@ -22175,6 +22180,7 @@ payload:
   - '+.nan-net.com'
   - '+.nandazhan.com'
   - '+.nanhuyt.com'
+  - '+.nano.org'
   - '+.nanocmos.ac.uk'
   - '+.nanonamad.com'
   - '+.nanopool.org'
@@ -26835,6 +26841,7 @@ payload:
   - '+.registerhulu.com'
   - '+.registeridm.com'
   - '+.registry.google'
+  - '+.regprivate.ru'
   - '+.reid-kerr.ac.uk'
   - '+.reidkerr.ac.uk'
   - '+.reigate.ac.uk'
@@ -32737,6 +32744,7 @@ payload:
   - '+.utcnist3.colorado.edu'
   - '+.utcreading.ac.uk'
   - '+.utdstc.com'
+  - '+.utopia.cool'
   - '+.utopianpal.com'
   - '+.uu-gg.com'
   - '+.uug22.com'
@@ -33560,6 +33568,7 @@ payload:
   - '+.vmwxw.com'
   - '+.vn.hao123.com'
   - '+.vnanchoi.ca'
+  - '+.vneshtbank.ru'
   - '+.vnet.link'
   - '+.vnware.net'
   - '+.vo.live'
@@ -34564,6 +34573,7 @@ payload:
   - '+.winchester.ac.uk'
   - '+.wincoll.ac.uk'
   - '+.windows-int.net'
+  - '+.windows-ppe.net'
   - '+.windows.nl'
   - '+.windows8.hk'
   - '+.windowsazure.com'

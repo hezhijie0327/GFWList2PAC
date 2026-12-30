@@ -1,8 +1,8 @@
 payload:
-# Checksum: MTc5ODUyNTc3NQo=
+# Checksum: MTc5ODYwODk3Mgo=
 # Title: Zhijie's GFWList for Clash
-# Version: 1.0.0-20261229-2
-# TimeUpdated: 2026-12-29T06:29:35+00:00
+# Version: 1.0.0-20261230-1
+# TimeUpdated: 2026-12-30T05:36:12+00:00
 # Expires: 3 hours (update frequency)
 # Homepage: https://github.com/hezhijie0327/GFWList2PAC
   - DOMAIN-SUFFIX,000aa.com
@@ -1155,10 +1155,13 @@ payload:
   - DOMAIN-SUFFIX,adrc-e.ac.uk
   - DOMAIN-SUFFIX,adrn.ac.uk
   - DOMAIN-SUFFIX,ads-api.duolingo.com
+  - DOMAIN-SUFFIX,ads-api.tiktok.com
   - DOMAIN-SUFFIX,ads-pixiv.net
+  - DOMAIN-SUFFIX,ads-sg.tiktok.com
   - DOMAIN-SUFFIX,ads-twitter.com
   - DOMAIN-SUFFIX,ads.ac.uk
   - DOMAIN-SUFFIX,ads.sber.ru
+  - DOMAIN-SUFFIX,ads.tiktok.com
   - DOMAIN-SUFFIX,ads.viqeo.tv
   - DOMAIN-SUFFIX,ads.yahoo.com
   - DOMAIN-SUFFIX,ads.yandex
@@ -2109,6 +2112,7 @@ payload:
   - DOMAIN-SUFFIX,analtime.org
   - DOMAIN-SUFFIX,analvids.com
   - DOMAIN-SUFFIX,analytics-alv.google.com
+  - DOMAIN-SUFFIX,analytics-sg.tiktok.com
   - DOMAIN-SUFFIX,analytics.cloud.unity3d.com
   - DOMAIN-SUFFIX,analytics.facebook.com
   - DOMAIN-SUFFIX,analytics.tiktok.com
@@ -2716,6 +2720,7 @@ payload:
   - DOMAIN-SUFFIX,applezh.com
   - DOMAIN-SUFFIX,applf.com
   - DOMAIN-SUFFIX,applfe.com
+  - DOMAIN-SUFFIX,applicationinsights.azure.com
   - DOMAIN-SUFFIX,applicationinsights.io
   - DOMAIN-SUFFIX,applicationinsights.net
   - DOMAIN-SUFFIX,applle.com
@@ -16703,7 +16708,6 @@ payload:
   - DOMAIN-SUFFIX,imzog.com
   - DOMAIN-SUFFIX,in-bank.ru
   - DOMAIN-SUFFIX,in-disguise.com
-  - DOMAIN-SUFFIX,in.applicationinsights.azure.com
   - DOMAIN-SUFFIX,in.com
   - DOMAIN-SUFFIX,in99.org
   - DOMAIN-SUFFIX,inaporn.com
@@ -16907,6 +16911,7 @@ payload:
   - DOMAIN-SUFFIX,institutionofelectronics.ac.uk
   - DOMAIN-SUFFIX,instructables.com
   - DOMAIN-SUFFIX,insuyo.xyz
+  - DOMAIN-SUFFIX,int-azure-api.net
   - DOMAIN-SUFFIX,intagram.com
   - DOMAIN-SUFFIX,intagrm.com
   - DOMAIN-SUFFIX,intarch.ac.uk
@@ -22175,6 +22180,7 @@ payload:
   - DOMAIN-SUFFIX,nan-net.com
   - DOMAIN-SUFFIX,nandazhan.com
   - DOMAIN-SUFFIX,nanhuyt.com
+  - DOMAIN-SUFFIX,nano.org
   - DOMAIN-SUFFIX,nanocmos.ac.uk
   - DOMAIN-SUFFIX,nanonamad.com
   - DOMAIN-SUFFIX,nanopool.org
@@ -26835,6 +26841,7 @@ payload:
   - DOMAIN-SUFFIX,registerhulu.com
   - DOMAIN-SUFFIX,registeridm.com
   - DOMAIN-SUFFIX,registry.google
+  - DOMAIN-SUFFIX,regprivate.ru
   - DOMAIN-SUFFIX,reid-kerr.ac.uk
   - DOMAIN-SUFFIX,reidkerr.ac.uk
   - DOMAIN-SUFFIX,reigate.ac.uk
@@ -32737,6 +32744,7 @@ payload:
   - DOMAIN-SUFFIX,utcnist3.colorado.edu
   - DOMAIN-SUFFIX,utcreading.ac.uk
   - DOMAIN-SUFFIX,utdstc.com
+  - DOMAIN-SUFFIX,utopia.cool
   - DOMAIN-SUFFIX,utopianpal.com
   - DOMAIN-SUFFIX,uu-gg.com
   - DOMAIN-SUFFIX,uug22.com
@@ -33560,6 +33568,7 @@ payload:
   - DOMAIN-SUFFIX,vmwxw.com
   - DOMAIN-SUFFIX,vn.hao123.com
   - DOMAIN-SUFFIX,vnanchoi.ca
+  - DOMAIN-SUFFIX,vneshtbank.ru
   - DOMAIN-SUFFIX,vnet.link
   - DOMAIN-SUFFIX,vnware.net
   - DOMAIN-SUFFIX,vo.live
@@ -34564,6 +34573,7 @@ payload:
   - DOMAIN-SUFFIX,winchester.ac.uk
   - DOMAIN-SUFFIX,wincoll.ac.uk
   - DOMAIN-SUFFIX,windows-int.net
+  - DOMAIN-SUFFIX,windows-ppe.net
   - DOMAIN-SUFFIX,windows.nl
   - DOMAIN-SUFFIX,windows8.hk
   - DOMAIN-SUFFIX,windowsazure.com
